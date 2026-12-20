@@ -1,7 +1,9 @@
 # Kepler Orbital Simulator
+[Click for Demo!](https://kepler-orbital-sim.vercel.app)
 
 A responsive React + Vite web app that visualizes Earth-satellite orbits from the
 six classical Keplerian elements, with a live React Three Fiber 3D preview.
+This is purely meant to be an illustrative, educational tool.
 
 ## Run it
 
